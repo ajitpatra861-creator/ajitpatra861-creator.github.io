@@ -13,7 +13,7 @@
   "heroImage": "",
   "heroCaption": "Fig. 1 — Triple active bridge: three H-bridges linked by a three-winding high-frequency transformer.",
   "aboutTitle": "One converter, three ports, high efficiency",
-  "about": "My work asks how a single isolated converter can serve three ports efficiently over a wide operating range: choosing phase shifts that keep the switches soft-switched, reduce circulating current and regulate each port independently.",
+  "about": "I am a PhD scholar in power electronics at the School of Electrical and Computer Sciences, IIT Bhubaneswar. My research focuses on multiport active bridge DC–DC converters for EV charging, including modulation, loss analysis and efficiency optimization. Before my PhD, I worked at IIT Bhubaneswar as a Project Associate. My work asks how a single isolated converter can serve three ports efficiently over a wide operating range: choosing phase shifts that keep the switches soft-switched, reduce circulating current and regulate each port independently.",
   "institute": "IIT Bhubaneswar, School of Electrical and Computer Sciences",
   "focus": "TAB converters, modulation & optimization",
   "advisor": "Prof. Name",
@@ -25,7 +25,7 @@
     "orcid": "",
     "linkedin": ""
   },
-  "updated": "Nov 2026",
+  "updated": "Dec 2026",
   "research": [
     {
       "sym": "φ",
