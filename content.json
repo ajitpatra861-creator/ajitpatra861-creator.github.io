@@ -2,20 +2,20 @@
   "name": "Ajit Kumar Patra",
   "email": "ajit.patra861@gmail.com",
   "headline": "PhD Scholar · Power Electronics · IIT Bhubaneswar",
-  "intro": "I design modulation and optimization strategies for **triple active bridge (TAB)** converters — multiport isolated DC–DC converters for solid-state transformers, EV chargers and DC microgrids.",
+  "intro": "I design modulation and optimization strategies for **multiport active bridge** converters — isolated DC–DC converters that link several sources and loads in EV chargers, solid-state transformers and DC microgrids.",
   "keywords": [
-    "triple active bridge",
+    "multiport active bridge",
     "phase-shift modulation",
     "zero-voltage switching",
-    "multiport DC conversion",
+    "EV charging",
     "loss optimization"
   ],
   "heroImage": "",
   "heroCaption": "Fig. 1 — Triple active bridge: three H-bridges linked by a three-winding high-frequency transformer.",
-  "aboutTitle": "One converter, three ports, high efficiency",
-  "about": "I am a PhD scholar in power electronics at the School of Electrical and Computer Sciences, IIT Bhubaneswar. My research focuses on multiport active bridge DC–DC converters for EV charging, including modulation, loss analysis and efficiency optimization. Before my PhD, I worked at IIT Bhubaneswar as a Project Associate. My work asks how a single isolated converter can serve three ports efficiently over a wide operating range: choosing phase shifts that keep the switches soft-switched, reduce circulating current and regulate each port independently.",
+  "aboutTitle": "One converter, many ports, high efficiency",
+  "about": "I am a PhD scholar in power electronics at the School of Electrical and Computer Sciences, IIT Bhubaneswar. My research focuses on multiport active bridge DC–DC converters for EV charging, including modulation, loss analysis and efficiency optimization. Before my PhD, I worked at IIT Bhubaneswar as a Project Associate. My work asks how a single isolated converter can serve several ports efficiently over a wide operating range: choosing phase shifts that keep the switches soft-switched, reduce circulating current and regulate each port independently.",
   "institute": "IIT Bhubaneswar, School of Electrical and Computer Sciences",
-  "focus": "TAB converters, modulation & optimization",
+  "focus": "Multiport converters, modulation & optimization",
   "advisor": "Prof. Name",
   "cv": "",
   "address": "School of Electrical and Computer Sciences, IIT Bhubaneswar, Argul, Odisha 752050",
@@ -58,7 +58,7 @@
     {
       "period": "Jun 2026 – now",
       "title": "PhD, Power Electronics",
-      "place": "IIT Bhubaneswar — triple active bridge converters"
+      "place": "IIT Bhubaneswar — multiport active bridge converters"
     },
     {
       "period": "Jan – Jun 2026",
@@ -365,7 +365,7 @@
   "projects": [
     {
       "id": "p1",
-      "title": "Triple active bridge converter prototype",
+      "title": "Multiport active bridge converter prototype",
       "status": "Ongoing",
       "period": "2026 – now",
       "role": "PhD research",
