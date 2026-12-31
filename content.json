@@ -56,6 +56,33 @@
     {
       "type": "conference",
       "year": "2026",
+      "title": "Optimized Modulation based on Aggregate Harmonic Components for Dual Transformer Based-Triple Active Bridge Converter in EV Application",
+      "authors": "A. K. Patra, K. Choudhary, D. De, B. Baghasingh, A. Singh, S. Sahu, A. Castellazzi, V. K. Dunna, V. Goel, R. Narayanan, T. Davis",
+      "venue": "2026 IEEE International Telecommunications Energy Conference (INTELEC), Nuremberg, Germany, Sep 2026",
+      "status": "Accepted",
+      "link": ""
+    },
+    {
+      "type": "conference",
+      "year": "2026",
+      "title": "Advanced Modelling and Control of Dual Transformer Quad Active Bridge Converter for a Dual Gun EV Charger Application",
+      "authors": "V. K. Dunna, D. De, K. Choudhary, A. Singh, A. K. Patra, S. Sahu, V. Goel, R. Narayanan, T. Davis",
+      "venue": "2026 IEEE International Telecommunications Energy Conference (INTELEC), Nuremberg, Germany, Sep 2026",
+      "status": "Accepted",
+      "link": ""
+    },
+    {
+      "type": "conference",
+      "year": "2026",
+      "title": "High Performance Quad-Active-Bridge with Series Voltage Injection based Efficiency Booster for Dual Gun EV Charging Application",
+      "authors": "D. De, A. Singh, K. Shanu, S. Sahu, A. K. Patra, K. Choudhary, V. K. Dunna, V. Goel, R. Narayanan, T. Davis",
+      "venue": "2026 IEEE International Telecommunications Energy Conference (INTELEC), Nuremberg, Germany, Sep 2026",
+      "status": "Accepted",
+      "link": ""
+    },
+    {
+      "type": "conference",
+      "year": "2026",
       "title": "A Novel Dual Gun High Power EV Charging Solution with Modular Dual-Transformer Quad-Active-Bridges",
       "authors": "S. Sahu, D. De, A. K. Patra, V. K. Dunna, B. Baghasingh, V. Goel, R. Narayanan, T. Davis",
       "venue": "2026 IEEE 6th International Conference on Sustainable Energy and Future Electric Transportation (SEFET), pp. 1–6, July 2026",
