@@ -48,10 +48,28 @@
       "type": "conference",
       "year": "2026",
       "title": "Detailed Loss Analysis of Multifunctional DT-QAB Converter as High Power EV Charger and Bipolar DC Voltage Regulator under Asymmetric Loading",
-      "authors": "A. K. Patra, et al.",
+      "authors": "A. K. Patra, D. De, S. Sahu, V. K. Dunna, B. Baghasingh, V. Goel, R. Narayanan, T. Davis",
       "venue": "2026 IEEE 12th Power India International Conference (PIICON), Bhubaneswar, Dec 2026",
       "status": "Accepted",
       "link": ""
+    },
+    {
+      "type": "conference",
+      "year": "2026",
+      "title": "A Novel Dual Gun High Power EV Charging Solution with Modular Dual-Transformer Quad-Active-Bridges",
+      "authors": "S. Sahu, D. De, A. K. Patra, V. K. Dunna, B. Baghasingh, V. Goel, R. Narayanan, T. Davis",
+      "venue": "2026 IEEE 6th International Conference on Sustainable Energy and Future Electric Transportation (SEFET), pp. 1–6, July 2026",
+      "status": "Published",
+      "link": "https://ieeexplore.ieee.org/abstract/document/11687639/"
+    },
+    {
+      "type": "conference",
+      "year": "2026",
+      "title": "Advanced Modeling and Observer based LQR Control of Paralleled Dual Active Bridge Converter for EV Charger",
+      "authors": "V. K. Dunna, D. De, S. Sahu, B. Baghasingh, A. K. Patra, V. Goel, R. Narayanan, T. Davis",
+      "venue": "2026 IEEE 6th International Conference on Sustainable Energy and Future Electric Transportation (SEFET), pp. 1–6, July 2026",
+      "status": "Published",
+      "link": "https://ieeexplore.ieee.org/abstract/document/11687414/"
     }
   ],
   "experience": [
